@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Binary downloads (the APK) and the logo live as CDN asset pointers in `src/assets/*.asset.json`; why: keeps large binaries out of the repo.
+- The install counter is read and incremented only through `src/lib/installs.functions.ts` (anon client + `increment_install_count` DB function); why: the table has no public write access.
