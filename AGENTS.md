@@ -30,5 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Project rules
-- Binary downloads (the APK) and the logo live as CDN asset pointers in `src/assets/*.asset.json`; why: keeps large binaries out of the repo.
+- The APK and logo are plain files under `public/` (never `lovable-assets` pointers); why: the site is also deployed on Vercel, where `/__l5e/` asset URLs do not resolve.
 - The install counter is read and incremented only through `src/lib/installs.functions.ts` (anon client + `increment_install_count` DB function); why: the table has no public write access.
