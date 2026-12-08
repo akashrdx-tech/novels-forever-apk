@@ -1,14 +1,19 @@
-# Welcome to your Lovable project
+# Novels Forever APK
+
+ya apk hy es ko sab useres easyly install kr sky asi website bno 
+https://novels-forever.vercel.app/ es website ka apk hy to es jesa hi bnana achy sa owner NADIA NAWAZ   installer counnt hone chahie
+
+(Host on Lovable instead of Vercel; use Lovable Cloud for the install counter.)
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/b26ee4c2-631b-4774-8abb-5cc7cec8838a).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +25,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
